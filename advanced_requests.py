@@ -1,11 +1,4 @@
-"""
-HTTP Requests = get, post, put, delete
-requests.get() = we ask external system for piece of data and give that to us in the response
-.post() = we give the external system some piece of data, in response we want to only know if it was successful
-.put() = where we update a piece of data in the external service
-.delete() = we want to delete data in the external service
 
-"""
 import datetime as t
 import requests
 import os
@@ -91,3 +84,4 @@ DELETE_ENDPOINT = f"{PIXELA_ENDPOINT}/{USER_NAME}/graphs/{GRAPH_ID}/{today_str}"
 
 # delete_response = requests.delete(url=DELETE_ENDPOINT, headers=headers)
 # print(delete_response.text)
+
